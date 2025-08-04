@@ -1,2 +1,3 @@
 # EmployeeDB
-A basic Node.js CLI app to manage employee data using MongoDB. Allows adding, viewing, updating, deleting employees, and sorting them by salary in ascending or descending order.
+A simple Node.js command-line app to manage employee records using MongoDB.  
+Supports add, view, update, delete, and sort by salary (ascending & descending).
